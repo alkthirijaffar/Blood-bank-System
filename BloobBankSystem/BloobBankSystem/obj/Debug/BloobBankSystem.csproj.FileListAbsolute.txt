@@ -1,0 +1,15 @@
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\bin\Debug\BloobBankSystem.exe.config
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\bin\Debug\BloobBankSystem.exe
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\bin\Debug\BloobBankSystem.pdb
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.csproj.AssemblyReference.cache
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.csproj.SuggestedBindingRedirects.cache
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.Form1.resources
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.Properties.Resources.resources
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.csproj.GenerateResource.cache
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.csproj.CoreCompileInputs.cache
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.exe
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.pdb
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.StockForm.resources
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.DonorsForm.resources
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.PatientsForm.resources
+C:\Users\G.B\Desktop\مشروع بنك الدم\VS\BloobBankSystem\BloobBankSystem\obj\Debug\BloobBankSystem.TransferForm.resources
